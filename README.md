@@ -1,2 +1,2 @@
 # netflixcursor
-to my new netflix project
+ Netflix UI Clone - Responsive frontend with React & TMDB API
